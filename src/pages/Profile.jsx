@@ -1,6 +1,6 @@
 import { auth } from "../firebase";
 import { FaUserCircle } from "react-icons/fa";
-import "../styles/Profile.css";
+import "../styles/profile.css";
 
 function Profile() {
 

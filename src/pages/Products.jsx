@@ -20,7 +20,7 @@ import {
 } from "firebase/firestore";
 import { toast } from "react-toastify";
 
-import "../styles/Products.css";
+import "../styles/products.css";
 
 function Products() {
   const [showModal, setShowModal] = useState(false);

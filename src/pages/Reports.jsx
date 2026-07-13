@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { FaFilePdf } from "react-icons/fa";
-import "../styles/Reports.css";
+import "../styles/reports.css";
 
 function Reports() {
 
