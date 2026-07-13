@@ -1,0 +1,151 @@
+.reports-page{
+
+    padding:30px;
+
+    background:#f5f7fb;
+
+    min-height:100vh;
+
+}
+
+.reports-card{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:18px;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+
+}
+
+.reports-card h2{
+
+    color:#16c47f;
+
+    margin-bottom:10px;
+
+}
+
+.reports-card p{
+
+    color:#64748b;
+
+    margin-bottom:30px;
+
+}
+
+.reports-toolbar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:end;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.filter-month{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+}
+
+.filter-month label{
+
+    font-weight:600;
+
+    color:#334155;
+
+}
+
+.filter-month select{
+
+    width:240px;
+
+    height:46px;
+
+    border:2px solid #e2e8f0;
+
+    border-radius:12px;
+
+    padding:0 15px;
+
+    outline:none;
+
+    font-size:15px;
+
+}
+
+.filter-month select:focus{
+
+    border-color:#16c47f;
+
+}
+
+.print-btn{
+
+    height:46px;
+
+    padding:0 24px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#16c47f;
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    cursor:pointer;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.print-btn:hover{
+
+    background:#12a96c;
+
+}
+
+@media(max-width:768px){
+
+.reports-toolbar{
+
+    flex-direction:column;
+
+    align-items:stretch;
+
+}
+
+.filter-month select{
+
+    width:100%;
+
+}
+
+.print-btn{
+
+    justify-content:center;
+
+}
+
+}

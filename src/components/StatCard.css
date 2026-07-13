@@ -1,0 +1,34 @@
+.stat-card {
+  background: white;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 18px;
+
+  padding: 20px;
+
+  min-height: 120px;
+}
+
+.stat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stat-header h6 {
+  margin: 0;
+
+  font-size: 13px;
+
+  color: #64748b;
+
+  text-transform: uppercase;
+}
+
+.stat-card h2 {
+  margin-top: 18px;
+
+  font-size: 32px;
+  font-weight: 700;
+}
